@@ -9,6 +9,3 @@ How I build: no vibe coding. I start from a short PRD, break it into steps, cut 
 - **[Handy (unofficial fork)](https://github.com/lucaebner/Handy)**: the open-source speech-to-text app Handy starts dictation from the keyboard only. To fit it into my daily workflow, I added a second trigger, so dictation now starts from the mouse as well. Rust.
 
 - **Hedwig** (private, showcase coming soon): an AI-native Mac mail app built to get through email faster.
-
-
-[LinkedIn](https://www.linkedin.com/in/lucaebner/)
